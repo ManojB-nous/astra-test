@@ -1,0 +1,111 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-21",
+  "deliveryOrder": "api-first",
+  "notes": [
+    "Use this file as the initial routing recommendation before implementation.",
+    "Confirm owner and impacted repos against workspace-repos.json after running discover-workspace.sh.",
+    "If no matching repo exists, add a proposal to repo-plans.json instead of creating a new repo silently."
+  ],
+  "features": [
+    {
+      "featureId": 10022,
+      "featureTitle": "Browse and filter movie shows by city, date, language, format and cinema",
+      "slug": "browse-filter-movie-shows",
+      "specsHomeRepoType": "api",
+      "ownerRepoType": "api",
+      "impactedRepoTypes": [
+        "api",
+        "ui",
+        "worker",
+        "shared-lib"
+      ],
+      "repoTypesToCheck": [
+        "api",
+        "ui",
+        "worker",
+        "shared-lib"
+      ],
+      "repoPlanCandidates": [
+        "ui",
+        "worker",
+        "shared-lib"
+      ],
+      "rationale": [
+        "Specs home defaults to the api repo because delivery order is API-first.",
+        "Feature includes both UI and backend signals, so the api repo is the default owner and the other side is marked as impacted."
+      ],
+      "signals": {
+        "ui": true,
+        "api": true,
+        "worker": true,
+        "shared": true
+      }
+    },
+    {
+      "featureId": 10023,
+      "featureTitle": "Search movie shows by keyword within the selected city and date",
+      "slug": "search-movie-shows-by",
+      "specsHomeRepoType": "api",
+      "ownerRepoType": "api",
+      "impactedRepoTypes": [
+        "api",
+        "ui",
+        "worker",
+        "shared-lib"
+      ],
+      "repoTypesToCheck": [
+        "api",
+        "ui",
+        "worker",
+        "shared-lib"
+      ],
+      "repoPlanCandidates": [
+        "ui",
+        "worker",
+        "shared-lib"
+      ],
+      "rationale": [
+        "Specs home defaults to the api repo because delivery order is API-first.",
+        "Feature includes both UI and backend signals, so the api repo is the default owner and the other side is marked as impacted."
+      ],
+      "signals": {
+        "ui": true,
+        "api": true,
+        "worker": true,
+        "shared": true
+      }
+    },
+    {
+      "featureId": 10024,
+      "featureTitle": "Display show list with showtimes and prices for a selected movie",
+      "slug": "display-show-list-with",
+      "specsHomeRepoType": "api",
+      "ownerRepoType": "api",
+      "impactedRepoTypes": [
+        "api",
+        "ui",
+        "shared-lib"
+      ],
+      "repoTypesToCheck": [
+        "api",
+        "ui",
+        "shared-lib"
+      ],
+      "repoPlanCandidates": [
+        "ui",
+        "shared-lib"
+      ],
+      "rationale": [
+        "Specs home defaults to the api repo because delivery order is API-first.",
+        "Feature includes both UI and backend signals, so the api repo is the default owner and the other side is marked as impacted."
+      ],
+      "signals": {
+        "ui": true,
+        "api": true,
+        "worker": false,
+        "shared": true
+      }
+    }
+  ]
+}

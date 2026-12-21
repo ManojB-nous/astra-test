@@ -1,0 +1,69 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-21T07:10:25.334Z",
+  "featureId": 10024,
+  "featureTitle": "Display show list with showtimes and prices for a selected movie",
+  "slug": "display-show-list-with",
+  "advisory": true,
+  "confidence": 0.55,
+  "ownerRepoType": "api",
+  "impactedRepoTypes": [
+    "api",
+    "ui",
+    "shared-lib"
+  ],
+  "candidateAreas": [
+    "UI screens/components",
+    "API routes/services",
+    "Data model/persistence",
+    "Authentication/authorization",
+    "Tests"
+  ],
+  "filesToReadFirst": [
+    "specs/.devx/project-context.md",
+    "specs/.devx/current-state.md",
+    "specs/.devx/implementation-check.md",
+    "specs/.devx/change-maps/display-show-list-with.md",
+    "specs/.devx/guidance/golden-repo-guidelines.md",
+    "specs/display-show-list-with/specs.md",
+    "specs/display-show-list-with/requirements.md",
+    "specs/display-show-list-with/prompt.md"
+  ],
+  "existingCodeSearchHints": [
+    {
+      "area": "UI screens/components",
+      "action": "Search the discovered workspace for existing ui screens/components before creating new code."
+    },
+    {
+      "area": "API routes/services",
+      "action": "Search the discovered workspace for existing api routes/services before creating new code."
+    },
+    {
+      "area": "Data model/persistence",
+      "action": "Search the discovered workspace for existing data model/persistence before creating new code."
+    },
+    {
+      "area": "Authentication/authorization",
+      "action": "Search the discovered workspace for existing authentication/authorization before creating new code."
+    },
+    {
+      "area": "Tests",
+      "action": "Search the discovered workspace for existing tests before creating new code."
+    }
+  ],
+  "testsToInspect": [
+    "Existing unit tests near candidate implementation files",
+    "Existing integration/API tests for related routes or services",
+    "Existing UI/e2e tests for related screens or flows"
+  ],
+  "constraints": [
+    "Verify every suggested path in the actual IDE workspace before editing.",
+    "Prefer extending existing modules over creating parallel implementations.",
+    "Existing code patterns override generic guidance when they conflict.",
+    "Do not create a new repo or major folder structure unless the spec explicitly requires it."
+  ],
+  "routingRationale": [
+    "Specs home defaults to the api repo because delivery order is API-first.",
+    "Feature includes both UI and backend signals, so the api repo is the default owner and the other side is marked as impacted."
+  ]
+}

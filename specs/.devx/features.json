@@ -1,0 +1,311 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-21T07:10:25.328Z",
+  "enableTdd": false,
+  "totalFeatures": 3,
+  "features": [
+    {
+      "id": 10022,
+      "taskId": "FEATURE-10022",
+      "title": "Browse and filter movie shows by city, date, language, format and cinema",
+      "slug": "browse-filter-movie-shows",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "**Filter option values:** What are the allowed values for City, Language, Format and Cinema, and where does each list come from? (Source marks them \"To be confirmed\".)",
+          "blocking": false
+        },
+        {
+          "id": "oq-2",
+          "text": "**Maximum result size:** What is the maximum number of shows returned, and is pagination or infinite scroll required?",
+          "blocking": false
+        },
+        {
+          "id": "oq-3",
+          "text": "**API definition:** What are the endpoint paths, HTTP methods, request and response schemas, error codes and status codes for the show listing query? None are stated in the source.",
+          "blocking": false
+        },
+        {
+          "id": "oq-4",
+          "text": "**Authentication:** Does browsing require a signed-in customer, or is it public?",
+          "blocking": false
+        },
+        {
+          "id": "oq-5",
+          "text": "**Filter dependencies:** Are filters dependent (e.g., Cinema options limited by selected City), or independent?",
+          "blocking": false
+        },
+        {
+          "id": "oq-6",
+          "text": "**Date filter semantics:** Is Date a single day or a range? What is the default (all dates or today)? How are past dates handled?",
+          "blocking": false
+        },
+        {
+          "id": "oq-7",
+          "text": "**Sort order:** What is the default ordering of shows in results?",
+          "blocking": false
+        },
+        {
+          "id": "oq-8",
+          "text": "**Search interaction:** Which fields does keyword search cover beyond movie title, and what are the matching and ranking rules? (Only the scoping rule to active filters is stated.)",
+          "blocking": false
+        },
+        {
+          "id": "oq-9",
+          "text": "**Price display:** Are price tiers by seat category or rounding rules required? (The design uses a single price per show; tiers and rounding are To be confirmed.)",
+          "blocking": false
+        },
+        {
+          "id": "oq-10",
+          "text": "**Requirement owners:** Who owns each requirement, as required by policy that every requirement carries an owner?",
+          "blocking": false
+        },
+        {
+          "id": "oq-11",
+          "text": "**Screen IDs:** What are the `S-` screen identifiers for Browse Shows and Show List?",
+          "blocking": false
+        },
+        {
+          "id": "oq-12",
+          "text": "**Non-functional targets:** What are the response time, availability and concurrency targets for the listing query?",
+          "blocking": false
+        },
+        {
+          "id": "oq-13",
+          "text": "**Analytics and observability:** Are any analytics events or logging requirements needed for filter usage? (None stated.)",
+          "blocking": false
+        },
+        {
+          "id": "oq-14",
+          "text": "**Localization:** Are languages beyond English required for customer-facing text?",
+          "blocking": false
+        },
+        {
+          "id": "oq-15",
+          "text": "**Document labeling and title conventions:** Policies in `policies.md` ask for the generated document to begin with \"Namaste Team\" and be labeled Confidential. These are reflected at the top of this spec. Confirm whether the downstream metadata block added by the service should preserve them.",
+          "blocking": false
+        }
+      ],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/browse-filter-movie-shows/specs.md",
+        "requirements": "specs/browse-filter-movie-shows/requirements.md",
+        "tasks": "specs/browse-filter-movie-shows/tasks.md",
+        "prompt": "specs/browse-filter-movie-shows/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 10022,
+          "title": "Browse and filter movie shows by city, date, language, format and cinema",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    },
+    {
+      "id": 10023,
+      "taskId": "FEATURE-10023",
+      "title": "Search movie shows by keyword within the selected city and date",
+      "slug": "search-movie-shows-by",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "**Searchable fields:** Which fields beyond movie title are searchable (for example, cinema name, language, genre, cast)? The UI helper text currently states \"Search by movie title\".",
+          "blocking": false
+        },
+        {
+          "id": "oq-2",
+          "text": "**Matching behaviour:** Is matching case-insensitive, partial/substring, prefix, or fuzzy? How are diacritics, punctuation and multi-word terms handled?",
+          "blocking": false
+        },
+        {
+          "id": "oq-3",
+          "text": "**Ranking and ordering:** How are search results ordered (relevance, showtime, alphabetical)?",
+          "blocking": false
+        },
+        {
+          "id": "oq-4",
+          "text": "**Search trigger:** Is search submit-only, or does it also run as the customer types (live or debounced)? Is the Enter key a submit?",
+          "blocking": false
+        },
+        {
+          "id": "oq-5",
+          "text": "**Term constraints:** Minimum and maximum term length; handling of empty, whitespace-only and special-character terms.",
+          "blocking": false
+        },
+        {
+          "id": "oq-6",
+          "text": "**Filter option values:** The allowed values for City, Date (range limits, past dates), Language, Format and Cinema, and how Date defaults are chosen (the story title refers to \"the selected city and date\").",
+          "blocking": false
+        },
+        {
+          "id": "oq-7",
+          "text": "**Result size and paging:** Maximum result size, pagination or infinite scroll, and the behaviour when results exceed the maximum.",
+          "blocking": false
+        },
+        {
+          "id": "oq-8",
+          "text": "**API details:** Endpoint paths, HTTP methods, request/response schemas, error codes and error schema, ownership of the search service within the microservices architecture, and whether keyword search extends the show-listing query or is a separate endpoint.",
+          "blocking": false
+        },
+        {
+          "id": "oq-9",
+          "text": "**Authentication:** Whether anonymous (not signed-in) customers may search, and any rate limiting or abuse protection.",
+          "blocking": false
+        },
+        {
+          "id": "oq-10",
+          "text": "**Idempotency and caching:** Caching expectations and consistency of results with show-listing data.",
+          "blocking": false
+        },
+        {
+          "id": "oq-11",
+          "text": "**Search term logging:** Whether search terms are logged or retained for analytics, and if so, retention and consent under the personal data policy.",
+          "blocking": false
+        },
+        {
+          "id": "oq-12",
+          "text": "**Performance and availability targets:** Latency, throughput and availability expectations for search.",
+          "blocking": false
+        },
+        {
+          "id": "oq-13",
+          "text": "**Screen identifiers:** `S-` ids for Browse Shows and Show List, plus requirement owners required by Golden Repo policy 1.",
+          "blocking": false
+        },
+        {
+          "id": "oq-14",
+          "text": "**Price tiers and rounding:** Price tiers per seat category and currency rounding rules (relevant to the price displayed in results).",
+          "blocking": false
+        },
+        {
+          "id": "oq-15",
+          "text": "**Empty-state precedence:** When both filters and a term yield no results, which message is shown (\"No shows match your filters\" or \"No shows match your search\")?",
+          "blocking": false
+        },
+        {
+          "id": "oq-16",
+          "text": "**Document conventions:** `policies.md` contains authoring conventions (labelling documents as Confidential, and starting generated files with a greeting). Should these be applied by the service when composing the final spec header?",
+          "blocking": false
+        }
+      ],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/search-movie-shows-by/specs.md",
+        "requirements": "specs/search-movie-shows-by/requirements.md",
+        "tasks": "specs/search-movie-shows-by/tasks.md",
+        "prompt": "specs/search-movie-shows-by/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 10023,
+          "title": "Search movie shows by keyword within the selected city and date",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    },
+    {
+      "id": 10024,
+      "taskId": "FEATURE-10024",
+      "title": "Display show list with showtimes and prices for a selected movie",
+      "slug": "display-show-list-with",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "API contract: What are the endpoint path, HTTP method, request parameters, response schema, error codes, and owning microservice for the show list operation?",
+          "blocking": false
+        },
+        {
+          "id": "oq-2",
+          "text": "Authentication/authorization: Must the customer be signed in to view the show list?",
+          "blocking": false
+        },
+        {
+          "id": "oq-3",
+          "text": "Price tiers per seat category: Are there multiple prices per show (by seat category)? Source states \"To be confirmed\"; only a single price per show is displayed until resolved.",
+          "blocking": false
+        },
+        {
+          "id": "oq-4",
+          "text": "Currency rounding rules: What rounding applies to prices? (To be confirmed.)",
+          "blocking": false
+        },
+        {
+          "id": "oq-5",
+          "text": "Filter option values: What are the City, Date, Language, Format, and Cinema values? (To be confirmed.)",
+          "blocking": false
+        },
+        {
+          "id": "oq-6",
+          "text": "Maximum result size and pagination: What limits apply to the show list? (To be confirmed.)",
+          "blocking": false
+        },
+        {
+          "id": "oq-7",
+          "text": "Ordering: In what order are shows sorted within a date group (for example, by showtime)?",
+          "blocking": false
+        },
+        {
+          "id": "oq-8",
+          "text": "Screen ID: What is the `S-` prefixed screen identifier for the Show List screen?",
+          "blocking": false
+        },
+        {
+          "id": "oq-9",
+          "text": "Requirement owners: Who owns each requirement (policy requires an owner)?",
+          "blocking": false
+        },
+        {
+          "id": "oq-10",
+          "text": "Date range: How many days of shows are listed, and how are past shows handled?",
+          "blocking": false
+        },
+        {
+          "id": "oq-11",
+          "text": "Performance and availability targets for the show list response: not stated.",
+          "blocking": false
+        },
+        {
+          "id": "oq-12",
+          "text": "Selected-show handoff: What data and navigation does \"Select show\" pass to booking (out of scope but needed for interface agreement)?",
+          "blocking": false
+        },
+        {
+          "id": "oq-13",
+          "text": "Mobile behavior: Is mobile delivered as a native app, a responsive web app, or both? The source says \"web and mobile\" with responsive screens at 390px.",
+          "blocking": false
+        },
+        {
+          "id": "oq-14",
+          "text": "Analytics: Are any usage analytics or observability events required? None are stated.",
+          "blocking": false
+        }
+      ],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/display-show-list-with/specs.md",
+        "requirements": "specs/display-show-list-with/requirements.md",
+        "tasks": "specs/display-show-list-with/tasks.md",
+        "prompt": "specs/display-show-list-with/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 10024,
+          "title": "Display show list with showtimes and prices for a selected movie",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    }
+  ]
+}
